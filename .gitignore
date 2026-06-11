@@ -1,0 +1,10 @@
+logs/
+models/
+outputs/
+dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env

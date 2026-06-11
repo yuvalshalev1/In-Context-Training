@@ -1,0 +1,3 @@
+[submodule "MetaGym"]
+	path = MetaGym
+	url = https://github.com/yuvalshalev1/MetaGym
